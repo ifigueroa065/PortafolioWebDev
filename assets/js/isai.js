@@ -35,7 +35,7 @@
       desc: 'Sitio para mostrar los servicios, el menú y hacer reservaciones en un nightclub de Antigua Guatemala. Partió de un prototipo en Figma.',
       tags: ['Diseño en Figma', 'Menú', 'Reservaciones'], keys: ['figma', 'mobilefirst'] },
     { id: 'forcesos', name: 'ForceSOS', type: 'web', typeLabel: 'Sitio web', place: 'Red global de multiasistencia', date: 'Septiembre 2023',
-      url: 'https://newpage.forcesos.com/home', domain: 'forcesos.com',
+      url: 'https://forcesos.com/', domain: 'forcesos.com',
       images: [IMG + 'portfolio-6.jpeg', IMG + 'portfolio-6-1.jpeg', IMG + 'portfolio-6-2.jpeg'],
       desc: 'Sitio para una red global de multiasistencia con profesionales en multiservicios y tecnología, pensado para dar una respuesta integral y oportuna a los inconvenientes de la vida cotidiana.',
       tags: ['Diseño en Figma', 'Servicios', 'Responsivo'], keys: ['figma', 'mobilefirst'] },
